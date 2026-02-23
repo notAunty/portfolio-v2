@@ -1,0 +1,30 @@
+---
+import "../styles/global.css";
+import favicon from "../img/favicon.png";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Khan Soh | Full-stack Developer & Data Scientist",
+  description = "Portfolio website for Khan Soh, full-stack developer and data scientist.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="icon" type="image/png" href={favicon.src} />
+  </head>
+  <body>
+    <div class="mx-auto min-h-screen w-full max-w-6xl px-5 pb-14 pt-8 md:px-10">
+      <slot />
+    </div>
+  </body>
+</html>

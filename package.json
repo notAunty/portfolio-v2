@@ -1,20 +1,25 @@
 {
   "name": "portfolio-v2",
   "version": "1.0.0",
-  "description": "The second iteration of my portfolio",
-  "main": "index.js",
+  "description": "Portfolio site migrated to Astro + React + Tailwind",
   "scripts": {
-    "dev": "webpack -w --config webpack.config.js --env production=false",
-    "build": "webpack --config webpack.config.js --env production=true",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "astro check"
   },
   "author": "Khan Soh <ksoh@tuta.io>",
   "license": "ISC",
+  "dependencies": {
+    "@astrojs/react": "^5.0.0-beta.3",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^6.0.0-beta.14",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0"
+  },
   "devDependencies": {
-    "@babel/core": "^7.14.8",
-    "@babel/preset-env": "^7.14.8",
-    "babel-loader": "^8.2.2",
-    "dotenv": "^16.0.0",
-    "webpack-cli": "^4.9.2"
+    "@astrojs/check": "^0.9.6",
+    "typescript": "^5.9.3"
   }
 }
